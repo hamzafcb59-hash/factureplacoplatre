@@ -13,9 +13,9 @@ version = 0.1
 
 # ملاحظة: python-bidi يجب تثبيته على 0.4.2 (الإصدارات الأحدث تفشل مع buildozer).
 # Pillow غير مطلوب (لا نُدرج صوراً في PDF) — يُتجاوز لتفادي بناء ثقيل على أندرويد.
-# مهم: p4a الحالي يبني Python 3.14 افتراضياً وKivy 2.3.x لا يدعمه، لذا نُثبّت
-# python3 وhostpython3 على 3.12.9 (Kivy 2.3.x يدعم حتى 3.12/3.13).
-requirements = python3==3.12.9,hostpython3==3.12.9,kivy==2.3.0,arabic-reshaper,python-bidi==0.4.2,six,fpdf2,fonttools,defusedxml
+# مهم: p4a الحالي (master) يبني Python 3.14 وKivy 2.3.x لا يدعمه، لذا نُثبّت
+# إصدار p4a مستقر يستخدم Python 3.11.5 + NDK 25b (متوافق تماماً مع Kivy 2.3.0).
+requirements = python3,kivy==2.3.0,arabic-reshaper,python-bidi==0.4.2,six,fpdf2,fonttools,defusedxml
 
 orientation = portrait
 fullscreen = 0
@@ -39,5 +39,5 @@ android.add_src =
 # android.add_activities = ...
 
 # ---------------------------------------------------------------- الأسطر التالية اختيارية
-# p4a.branch = master
+p4a.branch = v2024.01.21
 # buildozer.spec
