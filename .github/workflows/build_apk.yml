@@ -38,20 +38,6 @@ jobs:
           python -m pip install --upgrade pip setuptools wheel
           pip install "buildozer==1.5.0" "cython==0.29.36"
 
-      - name: Cache buildozer global dir
-        uses: actions/cache@v4
-        with:
-          path: ~/.buildozer
-          key: buildozer-global-${{ hashFiles('android/buildozer.spec') }}
-          restore-keys: buildozer-global-
-
-      - name: Cache buildozer local dir
-        uses: actions/cache@v4
-        with:
-          path: android/.buildozer
-          key: buildozer-local-${{ hashFiles('android/buildozer.spec') }}
-          restore-keys: buildozer-local-
-
       - name: Build debug APK
         working-directory: android
         run: buildozer -v android debug
