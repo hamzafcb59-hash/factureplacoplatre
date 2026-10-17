@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller / desktop builds
+/build/
+/dist/
+/desktop/dist/
+/desktop/build/
+*.exe
+
+# قواعد البيانات المحلية
+*.db
+*.sqlite
+*.sqlite3
+
+# Android / buildozer
+/android/bin/
+/android/.buildozer/
+/android/__pycache__/
+
+# Streamlit local
+.streamlit/secrets.toml
+
+# نظام التشغيل
+Thumbs.db
+.DS_Store

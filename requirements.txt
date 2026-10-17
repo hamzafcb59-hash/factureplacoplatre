@@ -1,0 +1,5 @@
+streamlit>=1.57
+pandas>=2.0
+fpdf2>=2.7
+arabic-reshaper>=3.0
+python-bidi>=0.4.2
