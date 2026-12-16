@@ -386,7 +386,11 @@ def agreger(items, std, prix, infos, marge_pct):
     lignes = []
     brut = 0.0
     total_marge = 0.0
-    for code, qte in totaux.items():
+    # ترتيب البنود حسب ترتيب الكتالوج (مطابق لنسخة سطح المكتب/Streamlit)
+    ordre = list(infos.keys())
+    codes = sorted(totaux.keys(), key=lambda c: ordre.index(c) if c in ordre else len(ordre))
+    for code in codes:
+        qte = totaux[code]
         if qte <= 0:
             continue
         qte_marge = math.ceil(qte * (1.0 + max(marge_pct, 0.0) / 100.0))
